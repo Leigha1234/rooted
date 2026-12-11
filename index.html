@@ -1,179 +1,898 @@
 <!DOCTYPE html>
-
 <html lang="en-GB">
-<head>
-<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><meta content="#112b21" name="theme-color"/>
-<title>Rooted CIC | Rooted in community. Growing stronger together.</title>
-<link href="assets/rooted-symbol.svg?v=2" rel="icon" type="image/svg+xml"/>
-<link href="assets/rooted-logo.png?v=2" rel="alternate icon" type="image/png"/>
-<link href="assets/rooted-logo.png?v=2" rel="apple-touch-icon"/>
-<meta content="Rooted CIC brings people together in Lossiemouth and across Moray through wellbeing, community events, learning and connection." name="description"/>
-<style>:root{--forest:#112b21;--deep:#0a211a;--leaf:#587749;--orange:#b7471c;--cream:#f8f4e9;--muted:#52665a;--white:#fff;--line:#cdd6c7;--sage:#e9eee2}
-
-*{box-sizing:border-box}
-html{scroll-behavior:smooth;scroll-padding-top:100px}
-body{margin:0;background:var(--cream);color:var(--forest);font:400 16px/1.7 'DM Sans',sans-serif}
-h1,h2,h3,p,figure{margin:0}
-h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:500;line-height:1.12;letter-spacing:-.035em}
-a{color:inherit;text-decoration:none}
-button{font:inherit;cursor:pointer}
-img{display:block;max-width:100%}
-.container{width:min(100% - 48px,1200px);margin:auto}
-.eyebrow{display:inline-block;font-size:.72rem;letter-spacing:.16em;font-weight:700;text-transform:uppercase;color:var(--orange)}
-.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;padding:12px 19px;border:1px solid transparent;border-radius:7px;font-size:.86rem;font-weight:700;line-height:1.4;transition:background .2s,transform .2s}
-.btn:hover{transform:translateY(-2px)}
-.btn-orange{background:var(--orange);color:white}
-.btn-orange:hover{background:#963916}
-.btn-dark{background:var(--forest);color:white}
-.btn-outline{border-color:currentColor;color:inherit}
-.btn-outline:hover{background:#78966b20}
-a:focus-visible,button:focus-visible{outline:3px solid #e58946;outline-offset:4px}
-.topline{background:var(--forest);color:white;text-align:center;padding:8px 16px;font-size:.78rem}
-.topline a{text-decoration:underline;text-underline-offset:3px}
-.header{position:sticky;top:0;z-index:30;background:var(--cream);border-bottom:1px solid var(--line)}
-.nav{display:flex;align-items:center;justify-content:space-between;gap:24px;min-height:82px}
-.brand{display:flex;align-items:center;gap:9px;font-size:1.35rem;font-weight:700;letter-spacing:-.06em;white-space:nowrap}
-.brand img{width:43px;height:43px;object-fit:contain}
-.brand span span{color:var(--orange)}
-.navlinks{display:flex;align-items:center;gap:clamp(12px,1.5vw,24px);font-size:.84rem;font-weight:600}
-.navlinks>a:not(.btn):hover{color:var(--orange)}
-.menu{display:none;background:transparent;border:1px solid var(--line);border-radius:7px;padding:8px 12px;color:var(--forest)}
-
-.hero{background:var(--cream);overflow:hidden}
-.hero-inner{display:grid;grid-template-columns:1fr 1fr;gap:clamp(28px,6vw,90px);align-items:center;padding-block:clamp(48px,7vw,96px)}
-.hero h1{font-size:clamp(3.8rem,7vw,6.5rem);line-height:.98;margin:20px 0 24px}
-.hero h1 em{color:var(--leaf);font-weight:400}
-.hero p{max-width:510px;color:var(--muted);font-size:1.08rem}
-.hero-actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:28px}
-.hero-art{position:relative;min-width:0}
-.hero-art .hero-photo{width:100%;aspect-ratio:4/5;object-fit:cover;border-radius:100px 12px 12px 12px}
-.hero-art .hero-logo{position:absolute;bottom:18px;right:18px;width:100px;height:100px;object-fit:contain;background:var(--cream);border-radius:50%;padding:8px}
-.impact{background:var(--sage);padding:24px 0}
-.impact-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:20px}
-.impact-item{border-left:1px solid #aabca2;padding:8px 18px}
-.impact-item strong{display:block;font-weight:700}
-.impact-item small{color:var(--muted)}
-.section{padding:clamp(55px,8vw,105px) 0}
-.section-heading{max-width:720px;margin-bottom:32px}
-.section h2{font-size:clamp(2.35rem,4.5vw,4rem);margin:12px 0 16px}
-.lead{color:var(--muted);font-size:1.05rem;line-height:1.8}
-.two-col{display:grid;grid-template-columns:1fr 1fr;gap:clamp(30px,7vw,90px);align-items:center}
-.two-col p{margin-bottom:18px}
-.photo-block{position:relative;overflow:hidden;border-radius:10px;min-height:380px;aspect-ratio:5/4}
-.photo-block img{width:100%;height:100%;position:absolute;inset:0;object-fit:cover}
-.photo-note{position:absolute;bottom:16px;left:16px;right:16px;background:var(--cream);padding:13px 18px;border-radius:5px;font-size:.88rem;font-weight:600}
-.values,.programme-grid,.goals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:28px}
-.value-card,.programme,.goal,.event-card{border-top:1px solid var(--line);padding:24px 0;background:transparent}
-.value-card h3,.programme h3,.event-card h3{font-size:1.65rem;margin:10px 0}
-.value-card p,.event-card p{color:var(--muted)}
-.symbol,.programme .icon{font-size:.8rem;font-weight:600;letter-spacing:.12em;color:var(--leaf)}
-.dark-section{background:var(--forest);color:var(--cream)}
-.dark-section .lead,.programme p{color:#d1dfce}
-.dark-section .eyebrow,.dark-section .icon{color:#b9d3a8}
-.programme{border-color:#ffffff35}
-.programme-partner{grid-column:span 2;background:#ffffff09;padding:26px;border-radius:8px;border:1px solid #ffffff30}
-.partner-mark{font-size:.75rem;letter-spacing:.12em;text-transform:uppercase;color:#b9d3a8}
-.partner-logo{width:min(100%,360px);margin-top:20px;border-radius:5px}
-.event-list{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
-.event-feature{display:grid;grid-template-columns:1fr 1.2fr;gap:32px;align-items:center;border-top:1px solid var(--line);padding:24px 0}
-.event-feature img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
-.event-copy h3{font-size:clamp(1.7rem,3vw,2.7rem);margin:10px 0}
-.event-copy p{color:var(--muted)}
-.event-meta{display:flex;flex-wrap:wrap;gap:8px;margin:16px 0}
-.chip{font-size:.78rem;background:var(--sage);padding:5px 10px;border-radius:4px}
-.community-photos{background:#fffdf7}
-.photo-gallery{display:grid;grid-template-columns:repeat(6,minmax(0,1fr));gap:24px}
-.photo-gallery-card{grid-column:span 2;min-width:0}
-.photo-gallery-card:nth-child(-n+2){grid-column:span 3}
-.photo-gallery-card img{width:100%;aspect-ratio:4/3;object-fit:cover;border-radius:8px}
-.photo-gallery-card figcaption{padding:12px 0}
-.photo-gallery-card strong{display:block;font-weight:700}
-.photo-gallery-card figcaption span{color:var(--muted);font-size:.88rem}
-.poster-section{background:var(--sage)}
-.poster-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:24px}
-.poster-card{min-width:0;border-bottom:1px solid var(--line);padding-bottom:18px}
-.poster-image{width:100%;aspect-ratio:4/5;object-fit:contain;background:#fffdf7;border-radius:7px;padding:8px}
-.poster-info{padding-top:14px}
-.poster-info h3{font-size:1.35rem;margin:6px 0}
-.poster-open{background:none;border:0;padding:0;color:var(--orange);font-weight:700}
-.poster-dialog{border:0;padding:0;background:transparent;max-width:92vw;max-height:94vh}
-.poster-dialog::backdrop{background:#071811e8}
-.poster-dialog img{max-width:90vw;max-height:85vh;object-fit:contain}
-.poster-close{position:fixed;right:20px;top:20px;background:white;border:0;border-radius:50%;width:44px;height:44px;font-size:1.5rem;z-index:2}
-.goal strong{display:block;font:500 clamp(2.5rem,5vw,4rem)/1.2 Fraunces,Georgia,serif;color:var(--leaf)}
-.goal span{color:var(--muted)}
-.orange-section{background:var(--forest);color:var(--cream)}
-.orange-section .lead{color:#d1dfce}
-.steps{display:grid;grid-template-columns:repeat(3,1fr);gap:28px;margin:32px 0}
-.step{border-top:1px solid #ffffff40;padding-top:20px}
-.step span{color:#b9d3a8;font-size:1.3rem}
-.step h3{font-size:1.65rem;margin:10px 0}
-.contact{display:grid;grid-template-columns:1fr 1fr;gap:40px;align-items:center}
-.contact-card{background:var(--sage);padding:clamp(24px,4vw,48px);border-radius:8px}
-.contact-card h3{font-size:2rem;margin:10px 0}
-.contact-card p{color:var(--muted);margin-bottom:20px}
-.contact-secondary{margin-top:20px;overflow-wrap:anywhere;font-size:.88rem}
-.contact-secondary a,.footer-credit a{text-decoration:underline;text-underline-offset:3px}
-.footer{background:var(--deep);color:var(--cream);padding:50px 0 24px}
-.footer-grid{display:flex;justify-content:space-between;gap:35px}
-.footer p{color:#c4d1c4;max-width:420px;margin-top:16px}
-.footer-links{display:flex;flex-wrap:wrap;gap:16px;align-content:flex-start;font-size:.85rem}
-.copyright{border-top:1px solid #ffffff30;margin-top:32px;padding-top:20px;font-size:.8rem;color:#c4d1c4}
-.footer-credit{display:block;margin-top:8px}
-
-@media(max-width:1050px){.menu{display:block}
-.navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);padding:24px;flex-direction:column;align-items:stretch;border-bottom:1px solid var(--line);max-height:75vh;overflow:auto}
-.navlinks.open{display:flex}
-}
-@media(max-width:760px){.container{width:calc(100% - 36px)}
-.hero-inner,.two-col,.event-feature,.contact{grid-template-columns:1fr}
-.hero-art .hero-photo{aspect-ratio:5/4;border-radius:60px 8px 8px 8px}
-.impact-grid,.values,.programme-grid,.goals,.poster-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
-.photo-gallery-card,.photo-gallery-card:nth-child(-n+2){grid-column:span 3}
-.steps{grid-template-columns:1fr}
-.footer-grid{flex-direction:column}
-.photo-block{min-height:280px}
-}
-@media(max-width:480px){.hero h1{font-size:3.8rem}
-.values,.programme-grid,.event-list,.poster-grid{grid-template-columns:1fr}
-.programme-partner{grid-column:span 1}
-.photo-gallery{grid-template-columns:1fr}
-.photo-gallery-card,.photo-gallery-card:nth-child(-n+2){grid-column:span 1}
-.hero-actions .btn{flex:1 1 auto}
-.nav{min-height:70px}
-.impact-item{padding:5px 10px}
-.poster-image{aspect-ratio:auto;max-height:480px}
-}
-@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}
-*{transition:none!important}
-}
-
-
-/* Compact editorial layout */
-.section{padding:clamp(32px,5vw,64px) 0}.section-heading{margin-bottom:22px}.section h2{font-size:clamp(2rem,3.6vw,3.3rem);margin:8px 0 12px}.hero-inner{padding-block:clamp(28px,4vw,54px);gap:clamp(20px,4vw,52px)}.hero h1{font-size:clamp(3rem,5.6vw,5.3rem);margin:12px 0 16px}.hero-actions{margin-top:18px}.nav{min-height:72px}.impact{padding:14px 0}.two-col{gap:clamp(20px,4vw,48px)}.photo-block{min-height:0;aspect-ratio:5/3}.values,.programme-grid,.goals,.steps{gap:16px}.value-card,.programme,.goal,.event-card{padding:16px 0}.programme-partner{padding:18px;grid-column:span 1}.partner-logo{max-width:250px;margin-top:12px}.event-feature{padding:14px 0;gap:22px}.event-feature img{aspect-ratio:5/4;object-fit:contain;background:#fffdf7;max-height:260px}.photo-gallery{gap:12px;grid-template-columns:repeat(5,minmax(0,1fr))}.photo-gallery-card,.photo-gallery-card:nth-child(-n+2){grid-column:span 1}.photo-gallery-card figcaption{padding:8px 0}.poster-grid{gap:16px;grid-template-columns:repeat(3,minmax(0,1fr))}.poster-image{max-height:245px}.contact-card{padding:24px}.footer{padding:32px 0 18px}.copyright{margin-top:20px}.hero-art{display:grid;grid-template-columns:1fr 1fr;gap:10px}.hero-art .hero-photo{aspect-ratio:4/3;border-radius:10px;grid-column:span 2}.hero-art .hero-tile{width:100%;height:155px;object-fit:contain;background:var(--sage);border-radius:8px}.hero-art .hero-logo{width:68px;height:68px;top:12px;bottom:auto;right:12px}.policy-links{display:flex;flex-wrap:wrap;gap:10px 20px;margin-top:18px;font-size:.85rem}.policy-links a,.policy-links button{text-decoration:underline;text-underline-offset:3px}.policy-links button{background:none;border:0;color:inherit;padding:0}.policy-dialog{width:min(720px,calc(100% - 24px));max-height:85vh;overflow:auto;border:1px solid var(--line);border-radius:12px;padding:24px;background:var(--cream);color:var(--forest)}.policy-dialog::backdrop{background:#071811b8}.policy-dialog h2{margin:10px 0 16px}.policy-dialog h3{font-size:1.2rem;margin:16px 0 6px}.policy-dialog p{margin:8px 0}.policy-dialog a,.cookie-banner a{text-decoration:underline}.policy-close{float:right}.cookie-banner{position:fixed;bottom:16px;left:16px;right:16px;max-width:660px;z-index:80;background:var(--cream);border:1px solid var(--line);border-radius:12px;box-shadow:0 8px 40px #0003;padding:18px}.cookie-banner[hidden],.cookie-options[hidden]{display:none}.cookie-banner h2{font-size:1.4rem;margin-bottom:6px}.cookie-banner p{font-size:.9rem}.cookie-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:12px}.cookie-options{margin-top:12px}.skip-link{position:absolute;left:12px;top:-100px;z-index:100;background:white;padding:10px}.skip-link:focus{top:8px}@media(max-width:760px){.photo-gallery{grid-template-columns:repeat(2,minmax(0,1fr))}.poster-grid{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-art .hero-photo{aspect-ratio:16/9}.hero-art .hero-tile{height:130px}.steps{gap:12px}.photo-block{min-height:0}}@media(max-width:480px){.hero h1{font-size:3rem}.poster-grid{grid-template-columns:1fr 1fr}.poster-info h3{font-size:1.05rem}.cookie-banner{bottom:8px;left:8px;right:8px;padding:14px}.cookie-actions .btn{font-size:.78rem;padding:9px 12px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*,*::before,*::after{transition:none!important;animation:none!important}}
-
-body{font-family:system-ui,sans-serif}h1,h2,h3,.goal strong{font-family:Georgia,serif}
-</style>
-</head>
-<body><a class="skip-link" href="#main-content">Skip to content</a>
-<div class="topline">🌱 Looking for a space for your next event? <a href="https://www.orbi-os.co.uk/book/book-b713a9fd" rel="noopener noreferrer" target="_blank">Hire our facilities ↗</a></div>
-<header class="header"><nav aria-label="Main navigation" class="container nav"><a class="brand" href="#home"><img alt="" src="assets/rooted-symbol.svg"/><span>ROOTED<span>.</span> <small style="font-size:.5em;letter-spacing:.1em">CIC</small></span></a><button aria-controls="navLinks" aria-expanded="false" class="menu" id="menuBtn">☰ Menu</button><div class="navlinks" id="navLinks"><a href="#about">Our story</a><a href="#programmes">What we do</a><a href="#events">What's on</a><a href="#gallery">The Den</a><a href="#partners">Get involved</a><a class="btn btn-orange" href="https://www.orbi-os.co.uk/book/book-b713a9fd" rel="noopener noreferrer" target="_blank">Hire our facilities ↗</a><a class="btn btn-orange" href="#contact">Contact us ↗</a></div></nav></header>
-<main id="main-content">
-<section class="hero" id="home"><div class="container hero-inner"><div><span class="eyebrow">Community • Connection • Wellbeing</span><h1>Belong.<br/>Connect.<br/><em>Grow.</em></h1><p>Rooted in community. Growing stronger together. We're creating welcoming spaces, meaningful connections and new opportunities for people across Lossiemouth and Moray.</p><div class="hero-actions"><a class="btn btn-orange" href="#about">Discover Rooted ↗</a><a class="btn btn-outline" href="#events">Explore events</a><a class="btn btn-outline" href="https://www.orbi-os.co.uk/book/book-b713a9fd" rel="noopener noreferrer" target="_blank">Hire our facilities ↗</a></div></div><div class="hero-art"><img alt="Inside The Den community café" class="hero-photo" fetchpriority="high" src="assets/cafe.JPG"/><img alt="Rooted CIC logo: people growing together as a tree, with roots" class="hero-logo" src="assets/rooted-logo.png"/><img alt="Business Connections community initiative" class="hero-tile" src="assets/business connections.jpeg"/><img alt="Rooted and Moray Training Club wellbeing partnership" class="hero-tile" src="assets/6EFC8B11-9733-41BE-9BB1-A4A2ED206F15.PNG"/></div></div></section>
-<div class="impact"><div class="container impact-grid"><div class="impact-item"><strong>For everyone</strong><small>A place to feel welcome</small></div><div class="impact-item"><strong>Community first</strong><small>People before profit</small></div><div class="impact-item"><strong>Local connections</strong><small>Working across Moray</small></div><div class="impact-item"><strong>Stronger together</strong><small>Building lasting wellbeing</small></div></div></div>
-<section class="section" id="about"><div class="container two-col"><div class="photo-block"><img alt="Inside The Den community café" loading="lazy" src="assets/cafe.JPG"/><div class="photo-note">A place to connect, belong and grow. 🌱</div></div><div><span class="eyebrow">Our story</span><h2>More than a space.<br/>A community.</h2><p class="lead">Rooted CIC is a community interest company based in Lossiemouth, working to improve wellbeing, reduce isolation and create opportunities for people to thrive.</p><p class="lead">We work alongside Moray Training Club, while operating as a separate organisation. Through The Den, community activities, partnerships and practical support, we're helping build a more connected Moray.</p><a class="btn btn-dark" href="#programmes">See what we're building ↗</a></div></div></section>
-<section class="section"><div class="container"><div class="section-heading"><span class="eyebrow">What guides us</span><h2>Our roots run deep.</h2><p class="lead">Our values shape how we welcome people, create opportunities and work with our community.</p></div><div class="values"><article class="value-card"><div class="symbol">01</div><h3>Connection</h3><p>Bringing people together and creating a sense of belonging.</p></article><article class="value-card"><div class="symbol">02</div><h3>Wellbeing</h3><p>Supporting mental, physical and social wellbeing in everyday life.</p></article><article class="value-card"><div class="symbol">03</div><h3>Opportunity</h3><p>Helping people learn, participate, build confidence and grow.</p></article><article class="value-card"><div class="symbol">04</div><h3>Inclusion</h3><p>Creating welcoming, accessible activities for different needs and backgrounds.</p></article><article class="value-card"><div class="symbol">05</div><h3>Community</h3><p>Listening locally and working with people, not just for them.</p></article><article class="value-card"><div class="symbol">06</div><h3>Impact</h3><p>Making a meaningful difference and learning from what works.</p></article></div></div></section>
-<section class="section dark-section" id="programmes"><div class="container"><div class="section-heading"><span class="eyebrow">What we do</span><h2>Something for everyone.</h2><p class="lead">From coffee and conversation to new skills and wellbeing support, we're growing a programme shaped by our community.</p></div><div class="programme-grid"><article class="programme"><div class="icon">01</div><h3>The Den</h3><p>A welcoming community café and gathering space for conversations and connection.</p></article><article class="programme"><div class="icon">02</div><h3>Wellbeing Wednesdays</h3><p>Informal sessions and guest speakers exploring wellbeing, recovery and everyday health.</p></article><article class="programme"><div class="icon">03</div><h3>Business &amp; Skills</h3><p>Community learning, business conversations and practical opportunities to develop.</p></article><article class="programme"><div class="icon">04</div><h3>Outdoor Wellbeing</h3><p>Developing opportunities to connect with Moray's outdoors and coastline.</p></article><article class="programme"><div class="icon">05</div><h3>Community Events</h3><p>Seasonal markets, workshops and celebrations that support local people and businesses.</p></article><article class="programme programme-partner"><div class="partner-mark">🤝 Community partnership</div><h3>Performance &amp; Wellbeing with Moray Training Club</h3><p>Working in partnership with Moray Training Club to bring together physical performance, wellbeing and community support — helping people feel stronger, healthier and more connected.</p><img alt="Rooted CIC together with Moray Training Club partnership logo" class="partner-logo" loading="lazy" src="assets/6EFC8B11-9733-41BE-9BB1-A4A2ED206F15.PNG"/></article></div></div></section>
-<section class="section" id="events"><div class="container"><div class="section-heading"><span class="eyebrow">What's on</span><h2>Come along. Bring someone.</h2><p class="lead">There's always room for one more at Rooted. Explore our regular programmes and look back at past community events.</p></div><div class="event-list"><article class="event-card"><span class="eyebrow">Regular programme</span><h3>Wellbeing Wednesdays</h3><p>Friendly conversations, wellbeing speakers, coffee and community connection. Check upcoming dates before travelling.</p></article><article class="event-card"><span class="eyebrow">Learning &amp; growth</span><h3>Business Academy</h3><p>Practical business learning and support for people building ideas and skills.</p></article></div><div class="section-heading" style="margin-top:24px"><span class="eyebrow">Event archive</span><h2>Past events.</h2></div><article class="event-feature"><img alt="Christmas Farmers’ Market event poster" loading="lazy" src="assets/christmas-market.png"/><div class="event-copy"><span class="eyebrow">Past event • 28 November 2026</span><h3>Christmas Farmers’ Market &amp; Santa’s Grotto 🎄</h3><p>Our Christmas Farmers’ Market and Santa’s Grotto brought together local makers, food, gifts and festive community spirit in Lossiemouth.</p><div class="event-meta"><span class="chip">Saturday 28 Nov</span><span class="chip">11am–3pm</span><span class="chip">Lossiemouth</span></div><a class="btn btn-dark" href="#posters">View event posters ↗</a></div></article><div class="event-list"><article class="event-card"><img alt="Past wreath-making workshop poster" loading="lazy" src="assets/Rooted Wreath-Making Workshop.png" style="max-height:180px;width:100%;object-fit:contain;margin-bottom:12px"/><span class="eyebrow">Past event</span><h3>Rooted Wreath-Making Workshop</h3><p>A festive creative workshop at Rooted.</p><a href="#posters" style="font-weight:800">View event poster ↗</a></article></div></div></section>
-<section class="section community-photos" id="gallery"><div class="container"><div class="section-heading"><span class="eyebrow">Life at Rooted</span><h2>Come in. Feel at home.</h2><p class="lead">A little look inside our community space — coffee, cake, conversation and a place to belong.</p></div><div class="photo-gallery"><figure class="photo-gallery-card"><img alt="A warm welcome" loading="lazy" src="assets/sign.JPG"/><figcaption><strong>A warm welcome</strong><span>The sign welcoming visitors to Rooted.</span></figcaption></figure><figure class="photo-gallery-card"><img alt="Our community space" loading="lazy" src="assets/shelves.JPG"/><figcaption><strong>Our community space</strong><span>A look around the welcoming café space.</span></figcaption></figure><figure class="photo-gallery-card"><img alt="Coffee &amp; cake" loading="lazy" src="assets/coffeeandcake.JPG"/><figcaption><strong>Coffee &amp; cake</strong><span>A little something to enjoy together.</span></figcaption></figure><figure class="photo-gallery-card"><img alt="Coffee and connection" loading="lazy" src="assets/coffee.JPG"/><figcaption><strong>Coffee and connection</strong><span>Good conversations start over coffee.</span></figcaption></figure><figure class="photo-gallery-card"><img alt="The Den café" loading="lazy" src="assets/cafe.JPG"/><figcaption><strong>The Den café</strong><span>A welcoming space to meet and connect.</span></figcaption></figure></div></div></section>
-<section class="section poster-section" id="posters"><div class="container"><div class="section-heading"><span class="eyebrow">The noticeboard</span><h2>See what's happening.</h2><p class="lead">Explore Rooted's community events, workshops, opportunities and past event posters. Tap any poster for a closer look.</p></div><div class="poster-grid"><article class="poster-card"><img alt="Business Academy poster" class="poster-image" loading="lazy" src="assets/business academy.jpeg"/><div class="poster-info"><span class="eyebrow">Community poster</span><h3>Business Academy</h3><button aria-label="Enlarge Business Academy poster" class="poster-open" type="button">View poster ↗</button></div></article><article class="poster-card"><img alt="Business Connections poster" class="poster-image" loading="lazy" src="assets/business connections.jpeg"/><div class="poster-info"><span class="eyebrow">Community poster</span><h3>Business Connections</h3><button aria-label="Enlarge Business Connections poster" class="poster-open" type="button">View poster ↗</button></div></article><article class="poster-card"><img alt="Christmas Market poster" class="poster-image" loading="lazy" src="assets/christmas-market.png"/><div class="poster-info"><span class="eyebrow">Past event</span><h3>Christmas Market</h3><button aria-label="Enlarge Christmas Market poster" class="poster-open" type="button">View poster ↗</button></div></article><article class="poster-card"><img alt="Donate a Coffee, Share Warmth poster" class="poster-image" loading="lazy" src="assets/Donate a Coffee, Share Warmth.png"/><div class="poster-info"><span class="eyebrow">Community poster</span><h3>Donate a Coffee, Share Warmth</h3><button aria-label="Enlarge Donate a Coffee, Share Warmth poster" class="poster-open" type="button">View poster ↗</button></div></article><article class="poster-card"><img alt="Parties poster" class="poster-image" loading="lazy" src="assets/parties.jpeg"/><div class="poster-info"><span class="eyebrow">Community poster</span><h3>Parties</h3><button aria-label="Enlarge Parties poster" class="poster-open" type="button">View poster ↗</button></div></article><article class="poster-card"><img alt="Rooted Wreath-Making Workshop poster" class="poster-image" loading="lazy" src="assets/Rooted Wreath-Making Workshop.png"/><div class="poster-info"><span class="eyebrow">Past event</span><h3>Rooted Wreath-Making Workshop</h3><button aria-label="Enlarge Rooted Wreath-Making Workshop poster" class="poster-open" type="button">View poster ↗</button></div></article></div></div></section><dialog aria-label="Poster preview" class="poster-dialog" id="posterDialog"><button aria-label="Close poster" class="poster-close" type="button">×</button><img alt=""/></dialog>
-<section class="section" id="contact"><div class="container contact"><div><span class="eyebrow">Get in touch</span><h2>Let's grow something good together.</h2><p class="lead">Want to collaborate, volunteer, support a programme or ask about an event? We'd love to hear from you.</p><p class="lead"><strong>Based in:</strong> Lossiemouth, Moray, Scotland.</p></div><div class="contact-card"><span class="eyebrow">Facility hire</span><h3>Hire our facilities.</h3><p>Looking for a welcoming space to host your next event, workshop, meeting or community activity? Explore our facilities and enquire about availability.</p><a class="btn btn-orange" href="https://www.orbi-os.co.uk/book/book-b713a9fd" rel="noopener noreferrer" target="_blank">Hire our facilities ↗</a><p class="contact-secondary">Have a question? <a href="mailto:info@morayperformanceandwellbeing.com">info@morayperformanceandwellbeing.com</a></p></div></div></section><section class="section" id="impact"><div class="container"><div class="section-heading"><span class="eyebrow">Our ambitions</span><h2>Big hopes. Real impact.</h2><p class="lead">These are our proposed 12-month targets — the outcomes we're working towards, not results already achieved.</p></div><div class="goals"><div class="goal"><strong>150+</strong><span>People participating</span></div><div class="goal"><strong>100+</strong><span>Free or subsidised sessions</span></div><div class="goal"><strong>12</strong><span>Community workshops</span></div><div class="goal"><strong>12</strong><span>Outdoor and coastal activities</span></div><div class="goal"><strong>10</strong><span>Volunteers involved</span></div><div class="goal"><strong>3+</strong><span>Referral partnerships</span></div></div></div></section>
-<section class="section orange-section" id="partners"><div class="container"><span class="eyebrow" style="color:#fff">Make a difference</span><h2>There's a place for you here.</h2><p class="lead" style="max-width:750px">Rooted grows through the generosity, energy and ideas of our community. Whether you're a local business, volunteer or supporter, you can help.</p><div class="steps"><div class="step"><span>01</span><h3>Partner with us</h3><p>Share expertise, sponsor a programme or collaborate on community activities.</p></div><div class="step"><span>02</span><h3>Give your time</h3><p>Support events, help us reach more people or volunteer your skills.</p></div><div class="step"><span>03</span><h3>Support our work</h3><p>Help fund accessible sessions, community equipment and improvements to our spaces.</p></div></div><a class="btn btn-outline" href="#contact">Let's talk about getting involved ↗</a></div></section>
-</main><footer class="footer"><div class="container"><div class="footer-grid"><div><a class="brand" href="#home"><img alt="" src="assets/rooted-symbol.svg"/><span>ROOTED<span>.</span> CIC</span></a><p>Rooted in community. Growing stronger together.<br/>A community interest company based in Lossiemouth, Moray.</p></div><div class="footer-links"><a href="#about">About</a><a href="#programmes">Programmes</a><a href="#events">Events</a><a href="#partners">Get involved</a><a href="#contact">Contact</a><a href="https://www.orbi-os.co.uk/book/book-b713a9fd" rel="noopener noreferrer" target="_blank">Hire our facilities ↗</a></div></div><div class="copyright"><span>© <span id="year"></span> Rooted CIC. Community first, always.</span><span class="footer-credit">Made by <span>MadeForMOR.</span> · Powered by <a href="https://www.orbi-os.co.uk/" rel="noopener noreferrer" target="_blank">ORBI.</a></span><div aria-label="Website policies" class="policy-links"><a data-policy="cookie" href="#policy-cookie">Cookie Policy</a><a data-policy="privacy" href="#policy-privacy">Privacy &amp; GDPR Policy</a><a data-policy="accessibility" href="#policy-accessibility">Accessibility Policy</a><a data-policy="cancellation" href="#policy-cancellation">Cancellation Policy</a><a data-policy="booking" href="#policy-booking">Booking &amp; Facility Hire Policy</a><button id="cookieSettings" type="button">Cookie settings</button></div></div></div></footer>
-<script>const b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.textContent=open?'✕ Close':'☰ Menu'});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='☰ Menu'}));document.getElementById('year').textContent=new Date().getFullYear();</script>
-<script>
-const posterDialog=document.getElementById('posterDialog');
+ <head>
+  <meta charset="utf-8"/>
+  <meta content="width=device-width,initial-scale=1" name="viewport"/>
+  <meta content="#112b21" name="theme-color"/>
+  <title>
+   Rooted CIC | Rooted in community. Growing stronger together.
+  </title>
+  <link href="assets/rooted-symbol.svg?v=2" rel="icon" type="image/svg+xml"/>
+  <link href="assets/rooted-logo.png?v=2" rel="alternate icon" type="image/png"/>
+  <link href="assets/rooted-logo.png?v=2" rel="apple-touch-icon"/>
+  <meta content="Rooted CIC brings people together in Lossiemouth and across Moray through wellbeing, community events, learning and connection." name="description"/>
+  <style>
+   :root{--forest:#112b21;--cream:#f8f4e9;--sage:#e9eee2;--orange:#a83e18;--muted:#52665a;--line:#cbd4c6}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:100px}body{margin:0;background:var(--cream);color:var(--forest);font:16px/1.65 system-ui,sans-serif}h1,h2,h3,p{margin:0 0 12px}h1,h2,h3{font-family:Georgia,serif;font-weight:500;line-height:1.12}h1{font-size:clamp(2.7rem,5.4vw,5rem);letter-spacing:-.045em}h1 em{color:#587749}h2{font-size:clamp(2rem,3.5vw,3.1rem);letter-spacing:-.035em}h3{font-size:1.4rem}a{color:inherit}button{font:inherit;cursor:pointer}img{display:block;max-width:100%}.container{width:min(1160px,calc(100% - 48px));margin:auto}.section{padding:clamp(36px,5vw,62px) 0}.intro{max-width:760px;margin-bottom:24px}.intro p,.lead{color:var(--muted);max-width:680px}.eyebrow,.number{display:block;color:var(--orange);font-size:.72rem;letter-spacing:.13em;text-transform:uppercase;font-weight:750;margin-bottom:10px}.actions{display:flex;flex-wrap:wrap;gap:10px;margin-top:18px}.btn{display:inline-flex;align-items:center;justify-content:center;gap:8px;text-decoration:none;border:1px solid transparent;border-radius:6px;padding:10px 16px;font-size:.88rem;font-weight:700;line-height:1.4}.btn-primary,.btn-orange{background:var(--orange);color:white}.btn-dark{background:var(--forest);color:white}.btn-outline{border-color:currentColor;background:transparent;color:inherit}.btn:hover{filter:brightness(.92)}:focus-visible{outline:3px solid #d77a35;outline-offset:4px}.header{position:sticky;top:0;z-index:20;background:var(--cream);border-bottom:1px solid var(--line)}.nav{display:flex;align-items:center;justify-content:space-between;gap:20px;min-height:76px}.brand{display:flex;align-items:center;gap:8px;text-decoration:none;font-weight:800;white-space:nowrap}.brand img{width:42px;height:42px;object-fit:contain}.brand span span{color:var(--orange)}.navlinks{display:flex;align-items:center;gap:15px;font-size:.83rem;font-weight:650}.navlinks a{text-decoration:none}.menu{display:none;background:transparent;border:1px solid currentColor;border-radius:5px;padding:8px 12px}.hero{background:linear-gradient(110deg,var(--cream),#e4eadb)}.hero-grid,.split{display:grid;grid-template-columns:1.2fr 1fr;gap:clamp(24px,5vw,64px);align-items:center}.hero-brand{text-align:center;display:grid;justify-items:center;gap:10px}.hero-brand img{width:min(260px,75%);height:auto}.hero-brand p{font-family:Georgia,serif;font-size:1.4rem;color:#587749}.values,.activities,.goals{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.values article{border-top:1px solid var(--line);padding-top:15px}.values p,.activities p,.services p{margin-bottom:14px}.services{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px}.services article,.activities article{padding:22px;border:1px solid var(--line);border-radius:8px;display:flex;flex-direction:column;align-items:flex-start}.services article .btn,.activities article .btn{margin-top:auto}.dark,.footer{background:var(--forest);color:#fff}.dark .intro p,.dark p{color:#d5e1d5}.dark .eyebrow,.dark .number{color:#b7d49f}.dark article{border-color:#ffffff38}.sage{background:var(--sage)}.venue-images{display:grid;grid-template-columns:1fr 1fr;gap:8px}.venue-images img{width:100%;aspect-ratio:16/10;object-fit:cover;border-radius:7px}.venue-images img:first-child{grid-column:span 2;aspect-ratio:16/8}.partnership{display:flex;align-items:center;gap:24px;border:1px solid var(--line);padding:20px;border-radius:8px}.partnership img{width:145px;max-width:35%;object-fit:contain}.targets-title{margin-top:24px}.goals div{border-top:1px solid var(--line);padding:12px 0}.goals strong{display:block;font:2rem Georgia,serif;color:#587749}.goals span{font-size:.9rem}.past-grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.poster-card{display:grid;grid-template-columns:120px 1fr;gap:18px;align-items:center;background:var(--cream);padding:16px;border-radius:8px}.poster-card img{width:100%;height:155px;object-fit:contain}.text-button{background:none;border:0;padding:0;color:var(--orange);font-weight:700;text-decoration:underline}.email{overflow-wrap:anywhere}.footer{padding:32px 0}.footer-grid{display:flex;justify-content:space-between;gap:24px}.footer-grid p{max-width:380px;color:#d5e1d5}.footer-links,.policy-links{display:flex;flex-wrap:wrap;gap:12px;font-size:.85rem;align-items:center}.copyright{border-top:1px solid #ffffff38;margin-top:22px;padding-top:18px;font-size:.82rem}.footer-credit{display:block;margin:8px 0}.policy-links button{background:none;color:inherit;border:0;text-decoration:underline;padding:0}.skip-link{position:absolute;left:12px;top:-100px;z-index:99;background:white;padding:10px}.skip-link:focus{top:8px}dialog{border:0;border-radius:10px;padding:24px;max-width:min(680px,92vw);max-height:85vh;overflow:auto;color:var(--forest);background:var(--cream)}dialog::backdrop{background:#071b15c9}.policy-dialog form{display:flex;justify-content:flex-end;margin-bottom:12px}.policy-dialog h3{margin-top:20px}.poster-dialog img{max-height:70vh;margin:auto;object-fit:contain}.poster-dialog button{display:block;margin-left:auto;border:0;background:transparent;font-size:1.8rem}.cookie-banner{position:fixed;bottom:16px;left:16px;z-index:50;background:var(--cream);border:1px solid var(--line);box-shadow:0 8px 30px #0003;border-radius:10px;padding:20px;width:min(480px,calc(100% - 32px))}.cookie-banner h2{font-size:1.5rem}.cookie-banner p{font-size:.9rem}.cookie-actions{display:flex;gap:8px;flex-wrap:wrap}[hidden]{display:none!important}@media(max-width:1050px){.menu{display:block}.navlinks{display:none;position:absolute;top:100%;left:0;right:0;background:var(--cream);padding:20px 24px;border-bottom:1px solid var(--line);align-items:flex-start;flex-direction:column}.navlinks.open{display:flex}}@media(max-width:680px){.container{width:calc(100% - 32px)}.hero-grid,.split,.services,.activities,.past-grid{grid-template-columns:1fr}.values,.goals{grid-template-columns:repeat(2,minmax(0,1fr))}.hero-brand img{width:160px}.hero-brand{gap:4px}.footer-grid{display:block}.poster-card{grid-template-columns:95px 1fr}.poster-card img{height:130px}.partnership{gap:14px}.section{padding:36px 0}.nav{min-height:66px}}@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+  </style>
+ </head>
+ <body>
+  <a class="skip-link" href="#main-content">
+   Skip to content
+  </a>
+  <header class="header">
+   <nav aria-label="Main navigation" class="container nav">
+    <a class="brand" href="#home">
+     <img alt="" src="assets/rooted-symbol.svg"/>
+     <span>
+      ROOTED
+      <span>
+       .
+      </span>
+      <small style="font-size:.5em;letter-spacing:.1em">
+       CIC
+      </small>
+     </span>
+    </a>
+    <button aria-controls="navLinks" aria-expanded="false" class="menu" id="menuBtn">
+     ☰ Menu
+    </button>
+    <div class="navlinks" id="navLinks">
+     <a href="#about">
+      Our purpose
+     </a>
+     <a href="#programmes">
+      How we help
+     </a>
+     <a href="#events">
+      What’s on
+     </a>
+     <a href="#gallery">
+      Our space
+     </a>
+     <a href="#partners">
+      Get involved
+     </a>
+     <a class="btn btn-primary" href="https://www.orbi-os.co.uk/book/book-b713a9fd" rel="noopener noreferrer" target="_blank">
+      Hire our facilities
+      <span aria-hidden="true">
+       ↗
+      </span>
+     </a>
+     <a class="btn btn-primary" href="#contact">
+      Contact us
+      <span aria-hidden="true">
+       ↗
+      </span>
+     </a>
+    </div>
+   </nav>
+  </header>
+  <main id="main-content">
+   <section class="section hero" id="home">
+    <div class="container">
+     <div class="hero-grid">
+      <div>
+       <span class="eyebrow">
+        Community · Connection · Wellbeing
+       </span>
+       <h1>
+        Rooted in community.
+        <br/>
+        <em>
+         Growing stronger together.
+        </em>
+       </h1>
+       <p class="lead">
+        Creating opportunities, improving wellbeing and bringing people together across Lossiemouth and Moray.
+       </p>
+       <div class="actions">
+        <a class="btn btn-primary" href="#programmes">
+         Discover what we do
+         <span aria-hidden="true">
+          ↗
+         </span>
+        </a>
+        <a class="btn btn-outline" href="#partners">
+         Get involved
+         <span aria-hidden="true">
+          ↗
+         </span>
+        </a>
+       </div>
+      </div>
+      <div class="hero-brand">
+       <img alt="Rooted CIC logo" loading="lazy" src="assets/rooted-logo.png"/>
+       <p>
+        Belong. Connect. Grow.
+       </p>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section" id="about">
+    <div class="container">
+     <div class="intro">
+      <span class="eyebrow">
+       Our purpose
+      </span>
+      <h2>
+       A community where everyone belongs.
+      </h2>
+      <p>
+       Rooted CIC is a community interest company based in Lossiemouth. We work to improve wellbeing, reduce isolation and create opportunities for people to thrive.
+      </p>
+     </div>
+     <div class="values">
+      <article>
+       <span class="number">
+        01
+       </span>
+       <h3>
+        Connection
+       </h3>
+       <p>
+        Bringing people together and reducing isolation.
+       </p>
+      </article>
+      <article>
+       <span class="number">
+        02
+       </span>
+       <h3>
+        Wellbeing
+       </h3>
+       <p>
+        Supporting physical, mental and social wellbeing.
+       </p>
+      </article>
+      <article>
+       <span class="number">
+        03
+       </span>
+       <h3>
+        Opportunity
+       </h3>
+       <p>
+        Helping people learn, build confidence and grow.
+       </p>
+      </article>
+      <article>
+       <span class="number">
+        04
+       </span>
+       <h3>
+        Inclusion
+       </h3>
+       <p>
+        Creating welcoming spaces for different backgrounds and needs.
+       </p>
+      </article>
+      <article>
+       <span class="number">
+        05
+       </span>
+       <h3>
+        Community
+       </h3>
+       <p>
+        Listening locally and working with people, not just for them.
+       </p>
+      </article>
+      <article>
+       <span class="number">
+        06
+       </span>
+       <h3>
+        Impact
+       </h3>
+       <p>
+        Making a meaningful difference and learning from what works.
+       </p>
+      </article>
+     </div>
+     <div class="actions">
+      <a class="btn btn-primary" href="#contact">
+       Talk to us about Rooted
+       <span aria-hidden="true">
+        ↗
+       </span>
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="section dark" id="programmes">
+    <div class="container">
+     <div class="intro">
+      <span class="eyebrow">
+       How we can help
+      </span>
+      <h2>
+       Support, connection and opportunity.
+      </h2>
+      <p>
+       Whether you want to meet new people, improve your wellbeing, develop skills or bring an idea to life, there is a place for you here.
+      </p>
+     </div>
+     <div class="services">
+      <article>
+       <span class="number">
+        01
+       </span>
+       <h3>
+        Community &amp; connection
+       </h3>
+       <p>
+        Find a welcoming place to meet people, build friendships and feel part of your community.
+       </p>
+       <a class="btn btn-outline" href="#events">
+        Find your community
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </article>
+      <article>
+       <span class="number">
+        02
+       </span>
+       <h3>
+        Health &amp; wellbeing
+       </h3>
+       <p>
+        Explore opportunities for physical, mental and social wellbeing, including our partnership with Moray Training Club.
+       </p>
+       <a class="btn btn-outline" href="#impact">
+        Explore wellbeing
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </article>
+      <article>
+       <span class="number">
+        03
+       </span>
+       <h3>
+        Business &amp; personal development
+       </h3>
+       <p>
+        Connect with local businesses, share ideas and develop practical skills through community learning.
+       </p>
+       <a class="btn btn-outline" href="#events">
+        Explore business support
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </article>
+      <article>
+       <span class="number">
+        04
+       </span>
+       <h3>
+        Community spaces
+       </h3>
+       <p>
+        Find a welcoming space for meetings, workshops, events and community activities.
+       </p>
+       <a class="btn btn-outline" href="https://www.orbi-os.co.uk/book/book-b713a9fd" rel="noopener noreferrer" target="_blank">
+        Hire our facilities
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="section" id="events">
+    <div class="container">
+     <div class="intro">
+      <span class="eyebrow">
+       What’s on
+      </span>
+      <h2>
+       Find something for you.
+      </h2>
+      <p>
+       Explore our regular activities and community initiatives. Contact us for current dates, availability and joining information.
+      </p>
+     </div>
+     <div class="activities">
+      <article>
+       <span class="eyebrow">
+        Wellbeing
+       </span>
+       <h3>
+        Wellbeing Wednesdays
+       </h3>
+       <p>
+        Friendly conversations, wellbeing speakers and community connection.
+       </p>
+       <a class="btn btn-outline" href="mailto:info@morayperformanceandwellbeing.com?subject=Wellbeing%20Wednesdays">
+        Ask about wellbeing
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </article>
+      <article>
+       <span class="eyebrow">
+        Business &amp; learning
+       </span>
+       <h3>
+        Business Academy &amp; Connections
+       </h3>
+       <p>
+        Practical learning, networking and support for people building ideas and skills.
+       </p>
+       <a class="btn btn-outline" href="mailto:info@morayperformanceandwellbeing.com?subject=Business%20support">
+        Ask about business support
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </article>
+      <article>
+       <span class="eyebrow">
+        Community support
+       </span>
+       <h3>
+        Donate a Coffee, Share Warmth
+       </h3>
+       <p>
+        Find out how you can support this community initiative.
+       </p>
+       <a class="btn btn-outline" href="mailto:info@morayperformanceandwellbeing.com?subject=Donate%20a%20coffee">
+        Find out more
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </article>
+     </div>
+     <div class="actions">
+      <a class="btn btn-primary" href="#contact">
+       Ask what’s coming up
+       <span aria-hidden="true">
+        ↗
+       </span>
+      </a>
+     </div>
+    </div>
+   </section>
+   <section class="section sage" id="gallery">
+    <div class="container">
+     <div class="split">
+      <div>
+       <div class="intro">
+        <span class="eyebrow">
+         Our space &amp; facility hire
+        </span>
+        <h2>
+         Bring your next idea to life.
+        </h2>
+        <p>
+         The Den is a welcoming community space for coffee, conversation and connection. Enquire about hosting your own meeting, workshop, private event or community activity.
+        </p>
+       </div>
+       <div class="actions">
+        <a class="btn btn-primary" href="https://www.orbi-os.co.uk/book/book-b713a9fd" rel="noopener noreferrer" target="_blank">
+         Hire our facilities
+         <span aria-hidden="true">
+          ↗
+         </span>
+        </a>
+        <a class="btn btn-outline" href="#contact">
+         Ask a question
+         <span aria-hidden="true">
+          ↗
+         </span>
+        </a>
+       </div>
+      </div>
+      <div class="venue-images">
+       <img alt="Inside The Den café" loading="lazy" src="assets/cafe.JPG"/>
+       <img alt="The Den community space" loading="lazy" src="assets/shelves.JPG"/>
+       <img alt="Coffee and cake at The Den" loading="lazy" src="assets/coffeeandcake.JPG"/>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section" id="impact">
+    <div class="container">
+     <div class="intro">
+      <span class="eyebrow">
+       Our impact &amp; partnerships
+      </span>
+      <h2>
+       Stronger together.
+      </h2>
+      <p>
+       We work alongside Moray Training Club as a separate organisation, bringing together physical performance, wellbeing and community support.
+      </p>
+     </div>
+     <div class="partnership">
+      <img alt="Rooted and Moray Training Club partnership logo" loading="lazy" src="assets/6EFC8B11-9733-41BE-9BB1-A4A2ED206F15.PNG"/>
+      <div>
+       <h3>
+        Working in partnership
+       </h3>
+       <p>
+        We want to help people feel stronger, healthier and more connected.
+       </p>
+       <a class="btn btn-outline" href="#partners">
+        Become a community partner
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </div>
+     </div>
+     <h3 class="targets-title">
+      Our proposed 12-month ambitions
+     </h3>
+     <p>
+      These are targets, not results already achieved.
+     </p>
+     <div class="goals">
+      <div>
+       <strong>
+        150+
+       </strong>
+       <span>
+        People participating
+       </span>
+      </div>
+      <div>
+       <strong>
+        100+
+       </strong>
+       <span>
+        Free or subsidised sessions
+       </span>
+      </div>
+      <div>
+       <strong>
+        12
+       </strong>
+       <span>
+        Community workshops
+       </span>
+      </div>
+      <div>
+       <strong>
+        12
+       </strong>
+       <span>
+        Outdoor and coastal activities
+       </span>
+      </div>
+      <div>
+       <strong>
+        10
+       </strong>
+       <span>
+        Volunteers involved
+       </span>
+      </div>
+      <div>
+       <strong>
+        3+
+       </strong>
+       <span>
+        Referral partnerships
+       </span>
+      </div>
+     </div>
+    </div>
+   </section>
+   <section class="section dark" id="partners">
+    <div class="container">
+     <div class="intro">
+      <span class="eyebrow">
+       Make a difference
+      </span>
+      <h2>
+       There’s a place for you here.
+      </h2>
+      <p>
+       Help us build a more connected Moray through your time, skills, ideas or support.
+      </p>
+     </div>
+     <div class="activities">
+      <article>
+       <h3>
+        Volunteer
+       </h3>
+       <p>
+        Give your time and skills to support community activities.
+       </p>
+       <a class="btn btn-outline" href="mailto:info@morayperformanceandwellbeing.com?subject=Volunteer">
+        Volunteer with us
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </article>
+      <article>
+       <h3>
+        Partner
+       </h3>
+       <p>
+        Share expertise and collaborate on local opportunities.
+       </p>
+       <a class="btn btn-outline" href="mailto:info@morayperformanceandwellbeing.com?subject=Partner">
+        Work with us
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </article>
+      <article>
+       <h3>
+        Support
+       </h3>
+       <p>
+        Help us grow accessible activities and community resources.
+       </p>
+       <a class="btn btn-outline" href="mailto:info@morayperformanceandwellbeing.com?subject=Support">
+        Support Rooted
+        <span aria-hidden="true">
+         ↗
+        </span>
+       </a>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="section sage" id="past-events">
+    <div class="container">
+     <div class="intro">
+      <span class="eyebrow">
+       Looking back
+      </span>
+      <h2>
+       Past events.
+      </h2>
+      <p>
+       A look back at previous community activities.
+      </p>
+     </div>
+     <div class="past-grid">
+      <article class="poster-card">
+       <img alt="Christmas Farmers’ Market &amp; Santa’s Grotto poster" loading="lazy" src="assets/christmas-market.png"/>
+       <div>
+        <span class="eyebrow">
+         Past event
+        </span>
+        <h3>
+         Christmas Farmers’ Market &amp; Santa’s Grotto
+        </h3>
+        <button class="text-button" type="button">
+         View poster ↗
+        </button>
+       </div>
+      </article>
+      <article class="poster-card">
+       <img alt="Rooted Wreath-Making Workshop poster" loading="lazy" src="assets/Rooted Wreath-Making Workshop.png"/>
+       <div>
+        <span class="eyebrow">
+         Past event
+        </span>
+        <h3>
+         Rooted Wreath-Making Workshop
+        </h3>
+        <button class="text-button" type="button">
+         View poster ↗
+        </button>
+       </div>
+      </article>
+     </div>
+    </div>
+   </section>
+   <section class="section" id="contact">
+    <div class="container">
+     <div class="split">
+      <div class="intro">
+       <span class="eyebrow">
+        Get in touch
+       </span>
+       <h2>
+        Let’s grow something good together.
+       </h2>
+       <p>
+        Whether you’re looking for support, interested in our activities or want to make a difference, we’d love to hear from you.
+       </p>
+      </div>
+      <div>
+       <p>
+        <strong>
+         Based in Lossiemouth, Moray, Scotland.
+        </strong>
+       </p>
+       <p>
+        <a class="email" href="mailto:info@morayperformanceandwellbeing.com">
+         info@morayperformanceandwellbeing.com
+        </a>
+       </p>
+       <div class="actions">
+        <a class="btn btn-primary" href="mailto:info@morayperformanceandwellbeing.com">
+         Contact us
+         <span aria-hidden="true">
+          ↗
+         </span>
+        </a>
+        <a class="btn btn-outline" href="https://www.orbi-os.co.uk/book/book-b713a9fd" rel="noopener noreferrer" target="_blank">
+         Hire our facilities
+         <span aria-hidden="true">
+          ↗
+         </span>
+        </a>
+       </div>
+      </div>
+     </div>
+    </div>
+   </section>
+  </main>
+  <dialog aria-label="Event poster" class="poster-dialog" id="posterDialog">
+   <button aria-label="Close poster" type="button">
+    ×
+   </button>
+   <img alt=""/>
+  </dialog>
+  <footer class="footer">
+   <div class="container">
+    <div class="footer-grid">
+     <div>
+      <a class="brand" href="#home">
+       <img alt="" src="assets/rooted-symbol.svg"/>
+       <span>
+        ROOTED
+        <span>
+         .
+        </span>
+        CIC
+       </span>
+      </a>
+      <p>
+       Rooted in community. Growing stronger together.
+       <br/>
+       A community interest company based in Lossiemouth, Moray.
+      </p>
+     </div>
+     <div class="footer-links">
+      <a href="#about">
+       About
+      </a>
+      <a href="#programmes">
+       Programmes
+      </a>
+      <a href="#events">
+       Events
+      </a>
+      <a href="#partners">
+       Get involved
+      </a>
+      <a href="#contact">
+       Contact
+      </a>
+      <a href="https://www.orbi-os.co.uk/book/book-b713a9fd" rel="noopener noreferrer" target="_blank">
+       Hire our facilities ↗
+      </a>
+     </div>
+    </div>
+    <div class="copyright">
+     <span>
+      ©
+      <span id="year">
+      </span>
+      Rooted CIC. Community first, always.
+     </span>
+     <span class="footer-credit">
+      Made by
+      <span>
+       MadeForMOR.
+      </span>
+      · Powered by
+      <a href="https://www.orbi-os.co.uk/" rel="noopener noreferrer" target="_blank">
+       ORBI.
+      </a>
+     </span>
+     <div aria-label="Website policies" class="policy-links">
+      <a data-policy="cookie" href="#policy-cookie">
+       Cookie Policy
+      </a>
+      <a data-policy="privacy" href="#policy-privacy">
+       Privacy &amp; GDPR Policy
+      </a>
+      <a data-policy="accessibility" href="#policy-accessibility">
+       Accessibility Policy
+      </a>
+      <a data-policy="cancellation" href="#policy-cancellation">
+       Cancellation Policy
+      </a>
+      <a data-policy="booking" href="#policy-booking">
+       Booking &amp; Facility Hire Policy
+      </a>
+      <button id="cookieSettings" type="button">
+       Cookie settings
+      </button>
+     </div>
+    </div>
+   </div>
+  </footer>
+  <script>
+   const b=document.getElementById('menuBtn'),n=document.getElementById('navLinks');b.addEventListener('click',()=>{const open=n.classList.toggle('open');b.setAttribute('aria-expanded',String(open));b.textContent=open?'✕ Close':'☰ Menu'});n.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>{n.classList.remove('open');b.setAttribute('aria-expanded','false');b.textContent='☰ Menu'}));document.getElementById('year').textContent=new Date().getFullYear();
+  </script>
+  <script>
+   const posterDialog=document.getElementById('posterDialog');
 document.querySelectorAll('.poster-card').forEach(card=>{const img=card.querySelector('img');card.querySelector('button').addEventListener('click',()=>{posterDialog.querySelector('img').src=img.src;posterDialog.querySelector('img').alt=img.alt;posterDialog.showModal()});img.addEventListener('error',()=>{console.warn('Poster unavailable',img.src)})});
 posterDialog.querySelector('button').addEventListener('click',()=>posterDialog.close());posterDialog.addEventListener('click',e=>{if(e.target===posterDialog)posterDialog.close()});
-</script>
-<dialog aria-labelledby="title-cookie" class="policy-dialog" id="policy-cookie"><form method="dialog"><button aria-label="Close policy" class="btn btn-outline policy-close">Close</button></form><h2 id="title-cookie">Cookie Policy</h2><p>This website uses browser storage to remember your cookie preference. This is necessary to respect your choice. The preference is stored locally in your browser until you clear it or change your settings.</p><p>No optional analytics or advertising scripts are included in this version of the website. Accepting optional cookies does not activate any such scripts. If these are introduced, this notice and consent controls must be updated before they are used.</p><p>External websites, including ORBI’s booking service, may use their own cookies. Their notices apply when you visit them. You can change your preference using Cookie settings in the footer.</p></dialog><dialog aria-labelledby="title-privacy" class="policy-dialog" id="policy-privacy"><form method="dialog"><button aria-label="Close policy" class="btn btn-outline policy-close">Close</button></form><h2 id="title-privacy">Privacy &amp; GDPR Policy</h2><p>Rooted CIC is responsible for personal information it collects in connection with its community activities and facility hire. Contact <a href="mailto:info@morayperformanceandwellbeing.com">info@morayperformanceandwellbeing.com</a> about privacy or your rights.</p><h3>Information and purposes</h3><p>When you contact us or request a booking, we may receive your name, contact details, booking requirements and correspondence. We use these to respond, arrange services, administer bookings and meet applicable legal obligations. Please avoid sending sensitive information unless necessary and agreed with us.</p><h3>Lawful bases</h3><p>Depending on the purpose, processing may be necessary for a contract or steps requested before a contract, our legitimate interests in responding to enquiries and operating services, or a legal obligation. Where consent is required, we will request it separately and you may withdraw it.</p><h3>Sharing and retention</h3><p>Bookings are made through ORBI, an external booking service. Information may be shared with service providers where necessary to deliver services, or where legally required. We aim to retain information only for as long as necessary for the relevant purpose and applicable obligations. Contact us for details of retention, recipients and any international transfers relevant to your information.</p><h3>Your rights</h3><p>Subject to applicable conditions, you may request access, correction, deletion, restriction or portability of your information, object to processing, and withdraw consent. You may complain to the <a href="https://ico.org.uk/">Information Commissioner’s Office</a>.</p></dialog><dialog aria-labelledby="title-accessibility" class="policy-dialog" id="policy-accessibility"><form method="dialog"><button aria-label="Close policy" class="btn btn-outline policy-close">Close</button></form><h2 id="title-accessibility">Accessibility Policy</h2><p>We aim to make Rooted’s website and activities welcoming and accessible. This website includes keyboard navigation, visible focus indicators, alternative text, responsive layouts and reduced-motion support.</p><p>We have not completed a formal WCAG accessibility audit and do not claim full conformance. Some event posters are images and may not have a complete text equivalent. External booking services may have different accessibility features.</p><p>If you need event information in another format, help booking or wish to discuss physical access requirements, please contact <a href="mailto:info@morayperformanceandwellbeing.com">info@morayperformanceandwellbeing.com</a>. We welcome feedback about barriers and reasonable adjustments.</p></dialog><dialog aria-labelledby="title-cancellation" class="policy-dialog" id="policy-cancellation"><form method="dialog"><button aria-label="Close policy" class="btn btn-outline policy-close">Close</button></form><h2 id="title-cancellation">Cancellation Policy</h2><p>If you need to cancel or change a booking, please contact <a href="mailto:info@morayperformanceandwellbeing.com">info@morayperformanceandwellbeing.com</a> as soon as possible, quoting your booking details.</p><p>Any cancellation deadlines, charges, deposits and refund conditions must be communicated and agreed before a paid booking is confirmed. No additional cancellation fee is established by this website notice alone.</p><p>If Rooted needs to cancel, we will contact the organiser to discuss the available options, including any applicable refund or alternative date. Nothing in this policy limits statutory consumer rights.</p></dialog><dialog aria-labelledby="title-booking" class="policy-dialog" id="policy-booking"><form method="dialog"><button aria-label="Close policy" class="btn btn-outline policy-close">Close</button></form><h2 id="title-booking">Booking &amp; Facility Hire Policy</h2><p>Use our facility hire link to submit your requirements through ORBI. A request is not a confirmed facility hire unless Rooted confirms it. Availability, charges, access arrangements, permitted activities and any specific hire conditions will be agreed before confirmation.</p><p>Organisers should provide accurate information, discuss accessibility or equipment needs in advance, follow agreed safety and venue instructions, and treat the premises and other users respectfully.</p><p>For changes or cancellations, see our Cancellation Policy or contact <a href="mailto:info@morayperformanceandwellbeing.com">info@morayperformanceandwellbeing.com</a>. Applicable statutory rights are unaffected.</p></dialog><aside aria-label="Cookie preferences" class="cookie-banner" hidden="" id="cookieBanner"><h2>Your privacy choices</h2><p>We use necessary browser storage to remember your choice. This site currently includes no optional analytics or advertising cookies. <a data-policy="cookie" href="#policy-cookie">Cookie policy</a>.</p><div class="cookie-options" hidden="" id="cookieOptions"><p>Necessary storage: always enabled. Optional cookies: none currently in use.</p></div><div class="cookie-actions"><button class="btn btn-dark" id="cookieAccept">Accept all</button><button class="btn btn-dark" id="cookieReject">Reject optional</button><button aria-expanded="false" class="btn btn-outline" id="cookieManage">Preferences</button></div></aside><script>(()=>{const banner=document.getElementById('cookieBanner'),options=document.getElementById('cookieOptions'),manage=document.getElementById('cookieManage'),key='rooted-cookie-choice-v1';let choice=null;try{choice=localStorage.getItem(key)}catch(e){}banner.hidden=!!choice;function save(value){try{localStorage.setItem(key,value)}catch(e){}banner.hidden=true;document.getElementById('cookieSettings').focus({preventScroll:true})}document.getElementById('cookieAccept').onclick=()=>save('accepted');document.getElementById('cookieReject').onclick=()=>save('rejected');manage.onclick=()=>{options.hidden=!options.hidden;manage.setAttribute('aria-expanded',String(!options.hidden))};document.getElementById('cookieSettings').onclick=()=>{banner.hidden=false;document.getElementById('cookieReject').focus()};document.querySelectorAll('[data-policy]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById('policy-'+a.dataset.policy).showModal()}));})();</script></body></html>
+  </script>
+  <dialog aria-labelledby="title-cookie" class="policy-dialog" id="policy-cookie">
+   <form method="dialog">
+    <button aria-label="Close policy" class="btn btn-outline policy-close">
+     Close
+    </button>
+   </form>
+   <h2 id="title-cookie">
+    Cookie Policy
+   </h2>
+   <p>
+    This website uses browser storage to remember your cookie preference. This is necessary to respect your choice. The preference is stored locally in your browser until you clear it or change your settings.
+   </p>
+   <p>
+    No optional analytics or advertising scripts are included in this version of the website. Accepting optional cookies does not activate any such scripts. If these are introduced, this notice and consent controls must be updated before they are used.
+   </p>
+   <p>
+    External websites, including ORBI’s booking service, may use their own cookies. Their notices apply when you visit them. You can change your preference using Cookie settings in the footer.
+   </p>
+  </dialog>
+  <dialog aria-labelledby="title-privacy" class="policy-dialog" id="policy-privacy">
+   <form method="dialog">
+    <button aria-label="Close policy" class="btn btn-outline policy-close">
+     Close
+    </button>
+   </form>
+   <h2 id="title-privacy">
+    Privacy &amp; GDPR Policy
+   </h2>
+   <p>
+    Rooted CIC is responsible for personal information it collects in connection with its community activities and facility hire. Contact
+    <a href="mailto:info@morayperformanceandwellbeing.com">
+     info@morayperformanceandwellbeing.com
+    </a>
+    about privacy or your rights.
+   </p>
+   <h3>
+    Information and purposes
+   </h3>
+   <p>
+    When you contact us or request a booking, we may receive your name, contact details, booking requirements and correspondence. We use these to respond, arrange services, administer bookings and meet applicable legal obligations. Please avoid sending sensitive information unless necessary and agreed with us.
+   </p>
+   <h3>
+    Lawful bases
+   </h3>
+   <p>
+    Depending on the purpose, processing may be necessary for a contract or steps requested before a contract, our legitimate interests in responding to enquiries and operating services, or a legal obligation. Where consent is required, we will request it separately and you may withdraw it.
+   </p>
+   <h3>
+    Sharing and retention
+   </h3>
+   <p>
+    Bookings are made through ORBI, an external booking service. Information may be shared with service providers where necessary to deliver services, or where legally required. We aim to retain information only for as long as necessary for the relevant purpose and applicable obligations. Contact us for details of retention, recipients and any international transfers relevant to your information.
+   </p>
+   <h3>
+    Your rights
+   </h3>
+   <p>
+    Subject to applicable conditions, you may request access, correction, deletion, restriction or portability of your information, object to processing, and withdraw consent. You may complain to the
+    <a href="https://ico.org.uk/">
+     Information Commissioner’s Office
+    </a>
+    .
+   </p>
+  </dialog>
+  <dialog aria-labelledby="title-accessibility" class="policy-dialog" id="policy-accessibility">
+   <form method="dialog">
+    <button aria-label="Close policy" class="btn btn-outline policy-close">
+     Close
+    </button>
+   </form>
+   <h2 id="title-accessibility">
+    Accessibility Policy
+   </h2>
+   <p>
+    We aim to make Rooted’s website and activities welcoming and accessible. This website includes keyboard navigation, visible focus indicators, alternative text, responsive layouts and reduced-motion support.
+   </p>
+   <p>
+    We have not completed a formal WCAG accessibility audit and do not claim full conformance. Some event posters are images and may not have a complete text equivalent. External booking services may have different accessibility features.
+   </p>
+   <p>
+    If you need event information in another format, help booking or wish to discuss physical access requirements, please contact
+    <a href="mailto:info@morayperformanceandwellbeing.com">
+     info@morayperformanceandwellbeing.com
+    </a>
+    . We welcome feedback about barriers and reasonable adjustments.
+   </p>
+  </dialog>
+  <dialog aria-labelledby="title-cancellation" class="policy-dialog" id="policy-cancellation">
+   <form method="dialog">
+    <button aria-label="Close policy" class="btn btn-outline policy-close">
+     Close
+    </button>
+   </form>
+   <h2 id="title-cancellation">
+    Cancellation Policy
+   </h2>
+   <p>
+    If you need to cancel or change a booking, please contact
+    <a href="mailto:info@morayperformanceandwellbeing.com">
+     info@morayperformanceandwellbeing.com
+    </a>
+    as soon as possible, quoting your booking details.
+   </p>
+   <p>
+    Any cancellation deadlines, charges, deposits and refund conditions must be communicated and agreed before a paid booking is confirmed. No additional cancellation fee is established by this website notice alone.
+   </p>
+   <p>
+    If Rooted needs to cancel, we will contact the organiser to discuss the available options, including any applicable refund or alternative date. Nothing in this policy limits statutory consumer rights.
+   </p>
+  </dialog>
+  <dialog aria-labelledby="title-booking" class="policy-dialog" id="policy-booking">
+   <form method="dialog">
+    <button aria-label="Close policy" class="btn btn-outline policy-close">
+     Close
+    </button>
+   </form>
+   <h2 id="title-booking">
+    Booking &amp; Facility Hire Policy
+   </h2>
+   <p>
+    Use our facility hire link to submit your requirements through ORBI. A request is not a confirmed facility hire unless Rooted confirms it. Availability, charges, access arrangements, permitted activities and any specific hire conditions will be agreed before confirmation.
+   </p>
+   <p>
+    Organisers should provide accurate information, discuss accessibility or equipment needs in advance, follow agreed safety and venue instructions, and treat the premises and other users respectfully.
+   </p>
+   <p>
+    For changes or cancellations, see our Cancellation Policy or contact
+    <a href="mailto:info@morayperformanceandwellbeing.com">
+     info@morayperformanceandwellbeing.com
+    </a>
+    . Applicable statutory rights are unaffected.
+   </p>
+  </dialog>
+  <aside aria-label="Cookie preferences" class="cookie-banner" hidden="" id="cookieBanner">
+   <h2>
+    Your privacy choices
+   </h2>
+   <p>
+    We use necessary browser storage to remember your choice. This site currently includes no optional analytics or advertising cookies.
+    <a data-policy="cookie" href="#policy-cookie">
+     Cookie policy
+    </a>
+    .
+   </p>
+   <div class="cookie-options" hidden="" id="cookieOptions">
+    <p>
+     Necessary storage: always enabled. Optional cookies: none currently in use.
+    </p>
+   </div>
+   <div class="cookie-actions">
+    <button class="btn btn-dark" id="cookieAccept">
+     Accept all
+    </button>
+    <button class="btn btn-dark" id="cookieReject">
+     Reject optional
+    </button>
+    <button aria-expanded="false" class="btn btn-outline" id="cookieManage">
+     Preferences
+    </button>
+   </div>
+  </aside>
+  <script>
+   (()=>{const banner=document.getElementById('cookieBanner'),options=document.getElementById('cookieOptions'),manage=document.getElementById('cookieManage'),key='rooted-cookie-choice-v1';let choice=null;try{choice=localStorage.getItem(key)}catch(e){}banner.hidden=!!choice;function save(value){try{localStorage.setItem(key,value)}catch(e){}banner.hidden=true;document.getElementById('cookieSettings').focus({preventScroll:true})}document.getElementById('cookieAccept').onclick=()=>save('accepted');document.getElementById('cookieReject').onclick=()=>save('rejected');manage.onclick=()=>{options.hidden=!options.hidden;manage.setAttribute('aria-expanded',String(!options.hidden))};document.getElementById('cookieSettings').onclick=()=>{banner.hidden=false;document.getElementById('cookieReject').focus()};document.querySelectorAll('[data-policy]').forEach(a=>a.addEventListener('click',e=>{e.preventDefault();document.getElementById('policy-'+a.dataset.policy).showModal()}));})();
+  </script>
+ </body>
+</html>
